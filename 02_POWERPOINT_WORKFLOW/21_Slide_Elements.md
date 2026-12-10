@@ -704,6 +704,14 @@ From 11-sketch library, choose best match:
 
 ### ICON PLACEMENT
 
+#### Icon on a Circle
+
+When an icon sits inside a coloured circle, the icon colour must contrast with the circle:
+- **Life Green circle (`#3DCD58`):** Dark Green icon (`#0A2F24`, 7.0:1) is the default. A white icon is also allowed, but white on Life Green is only 2.1:1, so the icon must be large enough to count as a graphic at 3:1 contrast. Check it before use.
+- **Signature Green circle (`#009530`):** white icon (3.9:1) passes for graphics (3:1).
+
+---
+
 #### Positioning Guidelines
 
 **Icons can be placed:**
