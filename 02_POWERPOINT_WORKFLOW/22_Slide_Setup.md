@@ -48,6 +48,10 @@ Rules that go with the table:
 - Captions, footers and kickers are 6pt. Don't use 6pt for body copy.
 - Text on a dark background uses Light Green, White or Electric Green, never Dark Green.
 
+**Hidden and default colours**
+- Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
+- Source notes are Small text. Use the Small row colour.
+
 **Mixed colours in one text box**
 - Some headlines and body text use more than one colour, for example emphasis words in a different colour.
 - If a text box has mixed colours in the original design, keep each run's own colour. Don't apply one colour to the whole box.
