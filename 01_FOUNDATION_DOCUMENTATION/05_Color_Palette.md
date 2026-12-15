@@ -125,7 +125,8 @@ Use this when a deck has a color that is not on the approved list above.
 | Role | Replace with |
 |------|--------------|
 | H1 headline on white | SE Signature Green `#009530` (see Doc 22) |
-| H2 heading or body text on white | SE Dark Green `#0A2F24` |
+| H2 heading on white, 18pt bold and up | SE Signature Green `#009530` |
+| H2 heading on white, below 18pt, and body text on white | SE Dark Green `#0A2F24` |
 | Text on a dark background | SE Light Green `#E7FFD9` or White |
 | Green accent, frame or outline on white | SE Signature Green `#009530` or SE Dark Green `#0A2F24` (Life Green fails 3:1 for graphics on white) |
 | Green accent, frame or outline on dark | SE Life Green `#3DCD58` or SE Electric Green `#5EFF59` |

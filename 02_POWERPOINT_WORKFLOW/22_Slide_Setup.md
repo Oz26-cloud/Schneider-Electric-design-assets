@@ -37,7 +37,7 @@ Layouts use a six-column grid.
 |---|---|---|---|---|---|---|---|
 | H1 Headline | Slide title | 20–28pt | SemiBold | Signature Green `#009530` | Electric Green `#5EFF59`, Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF`, or Electric Green `#5EFF59` for emphasis |
 | Subtitle | Line under the slide title | 14–19pt | Regular | Dark Green `#0A2F24` | Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
-| H2 Heading | Section headers, subheadings, card headings | 14–19pt | SemiBold | Dark Green `#0A2F24` | Electric Green `#5EFF59`, Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
+| H2 Heading | Section headers, subheadings, card headings | 14–19pt | SemiBold | Signature Green `#009530` at 18pt bold and up; Dark Green `#0A2F24` below 18pt | Electric Green `#5EFF59`, Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
 | Body | Body copy | 7–9pt | Regular | Dark Green `#0A2F24` | Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
 | Small | Captions, footers | 6pt | Regular | Dark Green `#0A2F24` | Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
 | Kicker | Label above a title | 6pt | SemiBold | Dark Green `#0A2F24` | Electric Green `#5EFF59` | Dark Green `#0A2F24` | White `#FFFFFF` |
@@ -51,7 +51,7 @@ Rules that go with the table:
 **Large text and Signature Green on white**
 - Signature Green `#009530` on white is about 3.9:1. It passes only for large text: 18pt bold or 24pt regular and larger.
 - Before using Signature Green on white for any run, check the run's size and weight. If it isn't large text, use Dark Green `#0A2F24` instead.
-- Apply this to H1 headlines and figures. Body and small text never use Signature Green on white.
+- Apply this to H1 headlines, H2 headings and figures. Body and small text never use Signature Green on white.
 
 **Hidden and default colours**
 - Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
