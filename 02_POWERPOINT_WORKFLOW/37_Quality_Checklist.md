@@ -79,7 +79,7 @@ This is your final gate. Nothing goes to client without passing all checks.
 
 - ☐ All text is readable from 20 feet away
 - ☐ Text contrast meets 4.5:1 minimum (WCAG AA standard)
-- ☐ White template: H1 in SE Signature Green (#009530), H2 in SE Signature Green at 18pt bold and up (otherwise Dark Green #0A2F24); body text in SE Dark Green (#0A2F24)
+- ☐ White template: H1 in SE Signature Green (#009530), H2 in SE Signature Green at 18pt bold and up (otherwise Dark Green #0A2F24); body text in SE Dark Green (#0A2F24), except emphasis phrases, which may use SE Signature Green (#009530) at any size
 - ☐ Mixed-colour text (emphasis words) keeps each run's colour; the add-in asked before changing it
 - ☐ Dark Green template: White, Light Green or Electric Green text on dark green (high contrast)
 - ☐ Light Green template: Dark Green text on light green (tested contrast)
