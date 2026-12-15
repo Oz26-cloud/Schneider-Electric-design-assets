@@ -56,6 +56,7 @@ Rules that go with the table:
 - Some headlines and body text use more than one colour, for example emphasis words in a different colour.
 - If a text box has mixed colours in the original design, keep each run's own colour. Don't apply one colour to the whole box.
 - Before changing a mixed-colour run, list each run with its current colour and its role. Ask for approval, then change only the runs that need it.
+- Keep a run if its colour is in the palette and passes contrast for its size. Change only runs that are off-palette or fail contrast.
 - If every run is the same colour, apply the role rule to the whole text box, as usual.
 
 ---
