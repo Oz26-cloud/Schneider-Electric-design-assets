@@ -48,6 +48,12 @@ Rules that go with the table:
 - Captions, footers and kickers are 6pt. Don't use 6pt for body copy.
 - Text on a dark background uses Light Green, White or Electric Green, never Dark Green.
 
+**Mixed colours in one text box**
+- Some headlines and body text use more than one colour, for example emphasis words in a different colour.
+- If a text box has mixed colours in the original design, keep each run's own colour. Don't apply one colour to the whole box.
+- Before changing a mixed-colour run, list each run with its current colour and its role. Ask for approval, then change only the runs that need it.
+- If every run is the same colour, apply the role rule to the whole text box, as usual.
+
 ---
 
 ## Bullets
