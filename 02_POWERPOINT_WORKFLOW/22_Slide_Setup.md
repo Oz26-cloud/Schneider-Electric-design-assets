@@ -52,7 +52,7 @@ Rules that go with the table:
 - Signature Green `#009530` on white is about 3.9:1. It passes only for large text: 18pt bold or 24pt regular and larger. Titles are always Signature Green on white, whatever their size.
 - For H2 headings and figures, check the size first: 18pt bold and up. Below that, use Dark Green.
 - Before using Signature Green on white for any run, check the run's size and weight. If it isn't large text, use Dark Green `#0A2F24` instead.
-- Body and small text never use Signature Green on white.
+- Body and small text never use Signature Green on white, with one exception: emphasis phrases inside body or card text may use Signature Green `#009530` on white at any font size (design decision). Emphasis phrases are bold.
 
 **Hidden and default colours**
 - Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
