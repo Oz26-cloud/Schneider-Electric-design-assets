@@ -710,7 +710,9 @@ Icons on a white template may use either colour, as long as each passes the 3:1 
 - **SE Dark Green `#0A2F24`:** about 14.5:1 on white. Default.
 - **SE Signature Green `#009530`:** about 3.9:1 on white. Passes for graphics.
 
-Electric Green `#5EFF59` and Life Green `#3DCD58` are not allowed for icons on white. Check the background before passing a white icon: a white icon on a white background is invisible.
+Electric Green `#5EFF59` and Life Green `#3DCD58` are not allowed for icons on white.
+
+**Frames, outlines and dividers on white:** use Signature Green `#009530` or Dark Green `#0A2F24`. Life Green is 2.1:1 on white, below the 3:1 rule for graphics, so it isn't allowed for frames or outlines on white. Check the background before passing a white icon: a white icon on a white background is invisible.
 
 ---
 

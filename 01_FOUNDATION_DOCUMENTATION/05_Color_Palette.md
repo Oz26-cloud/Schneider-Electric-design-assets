@@ -127,7 +127,8 @@ Use this when a deck has a color that is not on the approved list above.
 | H1 headline on white | SE Signature Green `#009530` (see Doc 22) |
 | H2 heading or body text on white | SE Dark Green `#0A2F24` |
 | Text on a dark background | SE Light Green `#E7FFD9` or White |
-| Green accent or highlight | SE Life Green `#3DCD58` |
+| Green accent, frame or outline on white | SE Signature Green `#009530` or SE Dark Green `#0A2F24` (Life Green fails 3:1 for graphics on white) |
+| Green accent, frame or outline on dark | SE Life Green `#3DCD58` or SE Electric Green `#5EFF59` |
 | Primary button | SE Life Green `#3DCD58` (see Doc 09) |
 | Background | White, SE Light Green `#E7FFD9` or SE Dark Green `#0A2F24`, to match the template |
 | Other accents | SE Amber, Cyan, Blue or Red, as accents only |
