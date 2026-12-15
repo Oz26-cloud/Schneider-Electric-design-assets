@@ -48,6 +48,11 @@ Rules that go with the table:
 - Captions, footers and kickers are 6pt. Don't use 6pt for body copy.
 - Text on a dark background uses Light Green, White or Electric Green, never Dark Green.
 
+**Large text and Signature Green on white**
+- Signature Green `#009530` on white is about 3.9:1. It passes only for large text: 18pt bold or 24pt regular and larger.
+- Before using Signature Green on white for any run, check the run's size and weight. If it isn't large text, use Dark Green `#0A2F24` instead.
+- Apply this to H1 headlines and figures. Body and small text never use Signature Green on white.
+
 **Hidden and default colours**
 - Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
 - Source notes are Small text. Use the Small row colour.
