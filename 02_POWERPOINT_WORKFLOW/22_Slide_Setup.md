@@ -46,7 +46,7 @@ Rules that go with the table:
 - Titles are always H1. Subheadings and card headings are always H2.
 - Body copy is 7–9pt. Flag body text outside this range for review, and don't resize it without approval.
 - Captions, footers and kickers are 6pt. Don't use 6pt for body copy.
-- Text on a dark background uses Light Green, White or Electric Green, never Dark Green.
+- Text on a dark background uses Light Green, White or Electric Green, never Dark Green. Life Green is also allowed for emphasis text on dark backgrounds (6.97:1 on Dark Green).
 
 **Large text and Signature Green on white**
 - Signature Green `#009530` on white is about 3.9:1. It passes only for large text: 18pt bold or 24pt regular and larger. Titles are always Signature Green on white, whatever their size.

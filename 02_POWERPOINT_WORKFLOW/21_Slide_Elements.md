@@ -712,6 +712,8 @@ Icons on a white template may use either colour, as long as each passes the 3:1 
 
 Electric Green `#5EFF59` and Life Green `#3DCD58` are not allowed for icons on white.
 
+**Filled graphics on white:** arrows, bars and other filled shapes use Signature Green `#009530`. Life Green is 2.1:1 on white and fails the 3:1 graphics rule, so it isn't used for filled graphics on white.
+
 **Decorative lines on white or Light Green:** use Signature Green `#009530` or Dark Green `#0A2F24`. A white line on a white or Light Green background is invisible, so don't leave it white.
 
 **Frames, outlines and dividers on white or Light Green:** use Signature Green `#009530` or Dark Green `#0A2F24`. Life Green is 2.1:1 on white, below the 3:1 rule for graphics, so it isn't allowed for frames or outlines on white. Secondary colours (Amber, Cyan, Blue, Red) are accents for charts, figures and emphasis only, so they are not used for frames, outlines or dividers on white, even though Amber is decorative. Check the background before passing a white icon: a white icon on a white background is invisible.
