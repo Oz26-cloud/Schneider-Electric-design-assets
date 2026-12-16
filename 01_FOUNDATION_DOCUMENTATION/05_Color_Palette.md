@@ -131,7 +131,7 @@ Use this when a deck has a color that is not on the approved list above.
 | Green accent, frame or outline on white | SE Signature Green `#009530` or SE Dark Green `#0A2F24` (Life Green fails 3:1 for graphics on white) |
 | Green accent, frame or outline on dark | SE Life Green `#3DCD58` or SE Electric Green `#5EFF59` |
 | Primary button | SE Life Green `#3DCD58` (see Doc 09) |
-| Background | White, SE Light Green `#E7FFD9` or SE Dark Green `#0A2F24`, to match the template |
+| Background | White, SE Light Green `#E7FFD9` or SE Dark Green `#0A2F24`, to match the template. Off-palette card or panel fills on white: SE Light Gray `#FAFAFA`. |
 | Other accents (charts, figures, emphasis) | SE Amber, Cyan, Blue or Red, as accents only. Never for frames, outlines or dividers on white. |
 
 **Step 3: Only if no role applies, use the closest approved color** and flag it for review. Do not match by hue alone. A bright green chosen for text can fail the 4.5:1 contrast rule.

@@ -712,6 +712,8 @@ Icons on a white template may use either colour, as long as each passes the 3:1 
 
 Electric Green `#5EFF59` and Life Green `#3DCD58` are not allowed for icons on white.
 
+**Off-palette fills on white:** card and panel backgrounds that aren't in the palette (for example grey-green `#F1F5F2`) become SE Light Gray `#FAFAFA`. Progress and chart bars, including the track behind a bar, use SE Dark Green `#0A2F24`.
+
 **Filled graphics on white:** arrows, bars and other filled shapes use Signature Green `#009530`. Life Green is 2.1:1 on white and fails the 3:1 graphics rule, so it isn't used for filled graphics on white.
 
 **Decorative lines on white or Light Green:** use Signature Green `#009530` or Dark Green `#0A2F24`. A white line on a white or Light Green background is invisible, so don't leave it white.
