@@ -37,7 +37,7 @@ Layouts use a six-column grid.
 |---|---|---|---|---|---|---|---|
 | H1 Headline | Slide title | 20–28pt | SemiBold | Signature Green `#009530` (always, any size) | Electric Green `#5EFF59`, Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF`, or Electric Green `#5EFF59` for emphasis |
 | Subtitle | Line under the slide title | 14–19pt | Regular | Dark Green `#0A2F24` | Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
-| H2 Heading | Section headers, subheadings, card headings | 14–19pt | SemiBold | Signature Green `#009530` at 18pt bold and up; Dark Green `#0A2F24` below 18pt | Electric Green `#5EFF59`, Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
+| H2 Heading | Section headers, subheadings, card headings | 12–18pt | SemiBold | Signature Green `#009530` | Electric Green `#5EFF59`, Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
 | Body | Body copy | 7–9pt | Regular | Dark Green `#0A2F24` | Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
 | Small | Captions, footers | 6pt | Regular | Dark Green `#0A2F24` | Light Green `#E7FFD9` or White `#FFFFFF` | Dark Green `#0A2F24` | White `#FFFFFF` |
 | Kicker | Label above a title | 6pt | SemiBold | Dark Green `#0A2F24` | Electric Green `#5EFF59` | Dark Green `#0A2F24` | White `#FFFFFF` |
@@ -50,7 +50,7 @@ Rules that go with the table:
 
 **Large text and Signature Green on white**
 - Signature Green `#009530` on white is about 3.9:1. It passes only for large text: 18pt bold or 24pt regular and larger. Titles are always Signature Green on white, whatever their size.
-- For H2 headings and figures, check the size first: 18pt bold and up. Below that, use Dark Green.
+- H2 headings on white are Signature Green at any size from 12pt to 18pt (design decision). Figures follow the same rule as H2 at 18pt bold and up.
 - Before using Signature Green on white for any run, check the run's size and weight. If it isn't large text, use Dark Green `#0A2F24` instead.
 - Body and small text never use Signature Green on white, with one exception: emphasis phrases inside body or card text may use Signature Green `#009530` on white at any font size (design decision). Emphasis phrases are bold.
 
