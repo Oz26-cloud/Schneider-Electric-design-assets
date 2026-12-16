@@ -57,7 +57,7 @@ Rules that go with the table:
 **Hidden and default colours**
 - Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
 - Source notes are Small text. Use the Small row colour.
-- Bullet markers take the colour of their paragraph's text. On a white template, bullets are Dark Green, like the body text. A bullet marker in another colour counts as off-palette and is changed to match the text.
+- Bullet markers on a white template are SE Signature Green `#009530`, whatever colour the bullet text is. A bullet marker in another colour counts as off-palette and is changed to Signature Green.
 
 **Mixed colours in one text box**
 - Some headlines and body text use more than one colour, for example emphasis words in a different colour.
