@@ -61,6 +61,7 @@ Rules that go with the table:
 **Hidden and default colours**
 - Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
 - Source notes are Small text. Use the Small row colour.
+- Paragraph end-marks and empty paragraphs are not visible. They follow this rule, even inside a headline, and use Dark Green `#0A2F24` on white.
 - Bullet markers on a white template are SE Signature Green `#009530`, whatever colour the bullet text is. A bullet marker in another colour counts as off-palette and is changed to Signature Green.
 - A bullet marker's colour is set separately from the text. Check the marker colour in the paragraph or list style, not the text colour. Don't infer it from the text.
 
