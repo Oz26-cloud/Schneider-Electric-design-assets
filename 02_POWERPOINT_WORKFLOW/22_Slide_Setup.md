@@ -54,6 +54,10 @@ Rules that go with the table:
 - Before using Signature Green on white for any run, check the run's size and weight. If it isn't large text, use Dark Green `#0A2F24` instead.
 - Body and small text never use Signature Green on white, with one exception: emphasis phrases inside body or card text may use Signature Green `#009530` on white at any font size (design decision). Emphasis phrases are bold.
 
+**Inherited colours**
+- Don't change layouts or masters. Any colour that comes from a layout or master is treated like any other colour on the slide.
+- If an inherited colour breaks the rules, fix it on the slide, using the role rule for that element.
+
 **Hidden and default colours**
 - Paragraph default colours (not visible on the text) and source notes on a white or Light Green background: SE Dark Green `#0A2F24`.
 - Source notes are Small text. Use the Small row colour.
